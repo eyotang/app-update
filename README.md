@@ -13,4 +13,4 @@
 
 每次向 `main` 推送都会触发全量部署。任务排队执行，开始时检出最新的 `main`，验证所有应用的清单后统一发布到 Cloudflare Worker `app-update`。上线后逐个检查公网响应的状态码和文件内容。任一清单校验失败都会在上传前终止任务。
 
-本仓库的 Actions Secrets 使用 `CLOUDFLARE_ACCOUNT_ID` 和 `CLOUDFLARE_API_TOKEN`。各应用仓库只需具有向本仓库提交清单的权限。手动补发时，在 Actions 中选择 `main` 运行部署工作流。
+在本仓库的 `release` 环境中配置 `CLOUDFLARE_ACCOUNT_ID` 和 `CLOUDFLARE_API_TOKEN`，并允许 `main` 分支部署。各应用仓库只需具有向本仓库提交清单的权限。手动补发时，在 Actions 中选择 `main` 运行部署工作流。
