@@ -1,10 +1,11 @@
 {
-  "version": "0.6.8",
-  "pub_date": "2026-12-07T05:39:50Z",
+  "version": "0.6.10",
+  "pub_date": "2026-12-15T05:19:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZGJnWitNQW5VZjR6VjlITjhjTmE0ZkVEc0hxOTllSDdBUmRkc3ExREpkR3RiTEgvdVhEQzRMdHRMNEEvR1BZRUQ2NDhBVlFNeGxBYWUrQXdyR1RDTFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxNTkzCkE4K2FYTFlObDFqaHVxRFlxaE9GRVJGSmdnVG43U1BCUVlzNUxUUWNVOUhnNmxuakJZSkFUeU9EVGxMaVZXaWcrL1ZaOGE1OW0yditidXpNclJxQUNBPT0K",
-      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.8/Metra-0.6.8-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFpHRFRZMlMrWVhua0VHYnRYZEJ3NWxBZnZnRGhpc3pyczQ0QzlJZlIvYW5maktlb2UySXRwTGZNU0Z1RUd4NEI3eENKYmc0VGFoTk1nUlMwOVNCYkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzExODU0ClROV0FOZjBOYU0rbGdDdGx4d1lkRElFMjlPd2xKVzc5N2IzcWNUNjdvVXBMVS93MUk2Y2hmNHRTUHArOEpESy9tb0ZKRzFMSkEvaW5qd1FPM1M3N0JRPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.10/Metra-0.6.10-windows-x64-setup.exe"
     }
-  }
+  },
+  "notes": "# Metra v0.6.10\n\n## English\n\nMetra now checks for updates with one request to Cloudflare. If the request fails, it retrieves the same update file from GitHub Releases. Both paths avoid the GitHub API rate limit shared by devices on the same public IP address.\n\nOn Windows, Metra uses the signature in the update file to verify the installer it downloads from GitHub. This saves a separate request for the signature. The installer runs only after verification succeeds.\n\nOn macOS, move Metra to Applications. Before the first launch, run this command to remove the quarantine attribute.\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```\n\n## 中文\n\nMetra 现在只需向 Cloudflare 发送一次请求即可检查更新。如果请求失败，它会从 GitHub Releases 获取同一份更新清单。两种方式都无需消耗同一出口 IP 下多台设备共享的 GitHub API 配额。\n\n在 Windows 上，Metra 会使用更新清单中的签名验证从 GitHub 下载的安装包，省去单独下载签名的请求。验证通过后，Metra 才会运行安装程序。\n\n在 macOS 上，将 Metra 移入“应用程序”后、首次启动前执行以下命令，移除隔离标记。\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```"
 }
