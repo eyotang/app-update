@@ -41,7 +41,6 @@ jobs:
             cp "$manifest" "dist/$manifest"
             sha256sum "dist/$manifest"
           done
-          cp _redirects dist/
       - name: Deploy all manifests to app-update
         uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
         with:
@@ -54,23 +53,26 @@ jobs:
           BASE_URL: https://app-update.bensetang.workers.dev
         run: |
           set -euo pipefail
-          verify_manifest() {
-            local url=$1 manifest=$2 delay status
+          verify_path() {
+            local url=$1 expected=$2 manifest=${3:-} delay status
             for delay in 0 3 8 15 30; do
               sleep "$delay"
               if status=$(curl --proto '=https' --silent --show-error --max-time 15 \
                   "$url" -o "$RUNNER_TEMP/public.json" -w '%{http_code}') &&
-                 [[ "$status" == 200 ]] && cmp -s "$manifest" "$RUNNER_TEMP/public.json"; then
-                echo "Verified $url"
-                echo "- $url" >> "$GITHUB_STEP_SUMMARY"
+                 [[ "$status" == "$expected" ]]; then
+                if [[ "$expected" == 200 ]] && ! cmp -s "$manifest" "$RUNNER_TEMP/public.json"; then
+                  continue
+                fi
+                echo "Verified $url (HTTP $status)"
+                echo "- $url (HTTP $status)" >> "$GITHUB_STEP_SUMMARY"
                 return 0
               fi
             done
-            echo "Public manifest verification failed for $url" >&2
+            echo "Verification failed for $url (expected HTTP $expected and matching content for manifests)" >&2
             return 1
           }
           for manifest in dist/*/latest.json; do
-            verify_manifest "$BASE_URL/${manifest#dist/}" "$manifest"
+            verify_path "$BASE_URL/${manifest#dist/}" 200 "$manifest"
           done
-          verify_manifest "$BASE_URL/" dist/metra/latest.json
-          verify_manifest "$BASE_URL/latest.json" dist/metra/latest.json
+          verify_path "$BASE_URL/" 404
+          verify_path "$BASE_URL/latest.json" 404

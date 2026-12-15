@@ -7,7 +7,7 @@
 | [Metra](https://github.com/eyotang/Metra/releases/latest) | `metra/latest.json` | [Metra 更新清单](https://app-update.bensetang.workers.dev/metra/latest.json) |
 | [S3 Studio](https://github.com/eyotang/s3studio/releases/latest) | `s3studio/latest.json` | [S3 Studio 更新清单](https://app-update.bensetang.workers.dev/s3studio/latest.json) |
 
-兼容路径 `/` 和 `/latest.json` 始终返回 Metra 的清单。
+清单只通过各自的应用目录提供。`/` 和 `/latest.json` 均返回 HTTP 404。
 
 ## 接入应用
 
