@@ -1,0 +1,10 @@
+{
+  "version": "0.6.8",
+  "pub_date": "2026-12-07T05:39:50Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZGJnWitNQW5VZjR6VjlITjhjTmE0ZkVEc0hxOTllSDdBUmRkc3ExREpkR3RiTEgvdVhEQzRMdHRMNEEvR1BZRUQ2NDhBVlFNeGxBYWUrQXdyR1RDTFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxNTkzCkE4K2FYTFlObDFqaHVxRFlxaE9GRVJGSmdnVG43U1BCUVlzNUxUUWNVOUhnNmxuakJZSkFUeU9EVGxMaVZXaWcrL1ZaOGE1OW0yditidXpNclJxQUNBPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.8/Metra-0.6.8-windows-x64-setup.exe"
+    }
+  }
+}

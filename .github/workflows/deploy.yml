@@ -1,0 +1,75 @@
+name: Publish desktop update manifests
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-update-production
+  queue: max
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # A queued run or retry must include updates made by other applications.
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Validate and stage every application
+        run: |
+          set -euo pipefail
+          test -s metra/latest.json
+          mkdir dist
+          for manifest in */latest.json; do
+            app=${manifest%/*}
+            if [[ ! "$app" =~ ^[a-z0-9][a-z0-9_-]*$ || -L "$app" || -L "$manifest" || ! -f "$manifest" ]]; then
+              echo "Invalid application directory or manifest" >&2
+              exit 1
+            fi
+            jq -se 'length == 1 and (.[0].version | type == "string" and test("\\S"))' "$manifest" >/dev/null
+            mkdir "dist/$app"
+            cp "$manifest" "dist/$manifest"
+            sha256sum "dist/$manifest"
+          done
+          cp _redirects dist/
+      - name: Deploy all manifests to app-update
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.173.1'
+          command: deploy --config wrangler.jsonc
+      - name: Check public files against the deployed snapshot
+        env:
+          BASE_URL: https://app-update.bensetang.workers.dev
+        run: |
+          set -euo pipefail
+          verify_manifest() {
+            local url=$1 manifest=$2 delay status
+            for delay in 0 3 8 15 30; do
+              sleep "$delay"
+              if status=$(curl --proto '=https' --silent --show-error --max-time 15 \
+                  "$url" -o "$RUNNER_TEMP/public.json" -w '%{http_code}') &&
+                 [[ "$status" == 200 ]] && cmp -s "$manifest" "$RUNNER_TEMP/public.json"; then
+                echo "Verified $url"
+                echo "- $url" >> "$GITHUB_STEP_SUMMARY"
+                return 0
+              fi
+            done
+            echo "Public manifest verification failed for $url" >&2
+            return 1
+          }
+          for manifest in dist/*/latest.json; do
+            verify_manifest "$BASE_URL/${manifest#dist/}" "$manifest"
+          done
+          verify_manifest "$BASE_URL/" dist/metra/latest.json
+          verify_manifest "$BASE_URL/latest.json" dist/metra/latest.json
