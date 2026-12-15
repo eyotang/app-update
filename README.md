@@ -1,6 +1,13 @@
 # 桌面应用更新清单
 
-每个应用在仓库根目录占用一个目录。Metra 的清单存放在 `metra/latest.json`，公开地址为 [Metra 更新清单](https://app-update.bensetang.workers.dev/metra/latest.json)。兼容路径 `/` 和 `/latest.json` 返回相同文件。
+每个应用在仓库根目录占用一个目录。清单直接取自对应应用的公开稳定版，保留原始字节。
+
+| 应用 | 仓库路径 | Cloudflare 地址 |
+| --- | --- | --- |
+| [Metra](https://github.com/eyotang/Metra/releases/latest) | `metra/latest.json` | [Metra 更新清单](https://app-update.bensetang.workers.dev/metra/latest.json) |
+| [S3 Studio](https://github.com/eyotang/s3studio/releases/latest) | `s3studio/latest.json` | [S3 Studio 更新清单](https://app-update.bensetang.workers.dev/s3studio/latest.json) |
+
+兼容路径 `/` 和 `/latest.json` 始终返回 Metra 的清单。
 
 ## 接入应用
 
