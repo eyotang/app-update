@@ -1,11 +1,23 @@
 {
-  "version": "0.6.13",
-  "pub_date": "2026-12-16T06:18:06Z",
+  "version": "0.6.14",
+  "pub_date": "2026-12-16T15:33:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFhuWkdqQzZITmdmbWtTclpabTd0MVBHSWo5cm5mTFdXTmxQejNNVzMvR0svcDF3UTVSNGpSQ2VMNTJHMVZGUDFURTdJYkVaNXEzM1pnOUVKN2luaUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAxNDY2Ck5ja0gwejIzaWxOOXdTMndPMnhqdi9QTEhtT2R4TWhmTXh0LzErTVdCMHNIVFlTTUpyZmVROHp6TWVVVSs2WEdCcXdseHJtZjFuTzQ3NFpQWGExRENBPT0K",
-      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.13/Metra-0.6.13-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFpLMy8wQnlGaHBMQWYxTldNQ0lyN3V0UENIV1A1QjFxMVFMeGpqdVJGVW1ZVnZmZUp1ZkdmZ05SK3V5VXFpZnpZOFpKMjNCbnc4bUczZnhQaXMxQUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1MTc2CkNraUphejRXbzBFUksya3NhanRaMmREK25VaWlydmtIaTdxWEJYY05sRkY0eVo5c1NIb0crV0pIK0NrR0ExZXg0dFBkbHQrdDhtZ092Mi83Z28vU0FBPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.14/Metra-0.6.14-windows-x64-setup.exe"
+    },
+    "windows-x86_64-portable": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZGI5MzhFOFhUMlpZMGRWbU9tcFBrU25TS1ltZ0dkKzA4L1paREM2b3FXeStMNzRZWTYzKzhQdUU5Qi83NWJibkltczAvQ0xmcndVSnZWeWMyZWVWcGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1MTc5ClIvZUpUZkVCRGE5SGpDaEtDN3FHT21Wa293V1MvbGR0dTN1Q1FDck1mUGxMNkhIQzRKcWNsUXV6MHlKTmppVFRpUzRoNFZIWDlwV2RDK3gzbDVDUUR3PT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.14/Metra-0.6.14-windows-x64-portable.exe"
+    },
+    "darwin-universal": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFZCVjA1RGNxQmgvK0U1OUNxdWZJaXBiRFRzWnhmeWdwM1pMVjRNcFBDdlV5bmNwL1NMM044aWgxRExvNkhpWGFreHJWc015NENuWkQ4d1NGbkFEcHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1MTgyCmJuOEE2R1M3MFFzblVTempjRVRWRlA2VERYREFTUHVyQ2RMdGJtYVJwSi9rczluRUt6Uk1OamhteVVlNVQ5cnBYNVVzYW5RV1liUnF3K2JJcmJRUUFnPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.14/Metra-0.6.14-macos-universal.dmg"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFcvSW9rYkNWVGU5Z0lTaVpmdHB5TVcyRDgwUVllai9ZdmRsTDc2N0N5V3g1SWtxMVpxV1VGUTM2Z0FDcVFXY0lGdCtMUU5uMCtRbTZwRG9TM2d0SVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM1MTg1Ck4rY1NRU0VqZi9ZcGdnVmNZSXRXdWFLUlYrb0thZjZHZTl6bXE4UEQ5cUszZG5oVHEydjZOd3Z0bDM5L2FsOVFjN0hxejkwQnpwRjhQOTlnMFFWaUNBPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.14/Metra-0.6.14-linux-x64.deb"
     }
   },
-  "notes": "# Metra v0.6.13\n\n## English\n\n- With **Auto-dock** enabled, the floating bubble now glides to the nearest side of the current display and shrinks when you release it. Move the pointer back over the bubble to keep it expanded.\n- The usage panel and **Settings** now share the same window size and position. The title, navigation and close buttons stay aligned as you switch between them.\n\nOn macOS, move Metra to Applications. Before the first launch, run this command to remove the quarantine attribute.\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```\n\n## 中文\n\n- 开启**自动吸边**后，拖动悬浮球并松手，它会滑向当前屏幕较近的一侧并逐渐收起。收起过程中移回鼠标，悬浮球会重新展开。\n- 用量面板与**设置**页现在共用相同的窗口尺寸和位置。切换时标题栏、导航按钮和关闭按钮保持对齐，窗口不再跳动。\n\n在 macOS 上，将 Metra 移入“应用程序”后、首次启动前执行以下命令，移除隔离标记。\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```"
+  "notes": "# Metra v0.6.14\n\n## English\n\n- Click **Check for updates** in the usage panel to start downloading a newer version as soon as Metra finds one. The progress bar, download size and speed stay at the bottom of the panel. Background checks still only notify you.\n- After Metra verifies the package signature, choose **Restart now** on an installed Windows copy, **Open package** on macOS or Linux, or **Show in folder** on Windows portable. Choose **Cancel** to discard the download.\n\nOn macOS, move Metra to Applications. Before the first launch, run this command to remove the quarantine attribute.\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```\n\n## 中文\n\n- 在用量面板点击**检查更新**，发现新版后立即开始下载。面板底部会显示进度条、下载量和速度，无需再回到顶部操作。后台检查仍然只提醒。\n- 安装包签名验证通过后，Windows 安装版可点击**立即重启**完成更新，macOS 和 Linux 可点击**打开安装包**继续安装，Windows 便携版可点击**在文件夹中显示**查看新版文件。点击**取消**可丢弃本次下载。\n\n在 macOS 上，将 Metra 移入“应用程序”后、首次启动前执行以下命令，移除隔离标记。\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```"
 }
