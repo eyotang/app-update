@@ -1,11 +1,11 @@
 {
-  "version": "0.6.12",
-  "pub_date": "2026-12-16T04:56:08Z",
+  "version": "0.6.13",
+  "pub_date": "2026-12-16T06:18:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZGYyK3pVZUJMVFVTMFRSSzFyQ0pWQjNEdDZlN1VBbTZVb0xwUGJjenlQYTYzMFV1VSttWjVUSDVUQVI5SHNsT3JhaUROa3V2RnEzdm5ZRzlIcnNTSGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk2NDY5CmtDR1J3Q1h2U04xY0NBOFI4NFNvVzkxQURGM2U4QkdocUxSQXNkN0h2N3hOejRET0Z0S0xHQUlyd3BVR1JlR0hieTdNMGpvaUpBMXh3c0duVXVjdkJRPT0K",
-      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.12/Metra-0.6.12-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVRNytSL1RLQlZ0ZFhuWkdqQzZITmdmbWtTclpabTd0MVBHSWo5cm5mTFdXTmxQejNNVzMvR0svcDF3UTVSNGpSQ2VMNTJHMVZGUDFURTdJYkVaNXEzM1pnOUVKN2luaUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAxNDY2Ck5ja0gwejIzaWxOOXdTMndPMnhqdi9QTEhtT2R4TWhmTXh0LzErTVdCMHNIVFlTTUpyZmVROHp6TWVVVSs2WEdCcXdseHJtZjFuTzQ3NFpQWGExRENBPT0K",
+      "url": "https://github.com/eyotang/Metra/releases/download/v0.6.13/Metra-0.6.13-windows-x64-setup.exe"
     }
   },
-  "notes": "# Metra v0.6.12\n\n## English\n\nThe checkboxes are back in **Settings → Provider display**. Choose which signed-in tools appear in the floating bubble and status bar.\n\n- Hiding a tool keeps it in the usage panel. Metra continues to detect it and refresh its usage automatically.\n- Metra restores the display choices you saved before v0.6.11 and remembers them across restarts, rescans and sign-ins.\n- Newly detected tools appear by default once signed in. Keep at least one available tool checked.\n\nOn macOS, move Metra to Applications. Before the first launch, run this command to remove the quarantine attribute.\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```\n\n## 中文\n\n**设置 → 服务显示**中的勾选框已恢复。现在可以选择哪些已登录的工具显示在悬浮球和状态栏中。\n\n- 取消勾选后，用量面板仍会显示该工具。Metra 会继续自动检测并刷新用量。\n- Metra 会恢复 v0.6.11 之前保存的显示偏好。重启、重新扫描或重新登录后，选择都会保留。\n- 新检测到的工具首次登录后默认勾选。手动调整时，请至少保留一个可用工具。\n\n在 macOS 上，将 Metra 移入“应用程序”后、首次启动前执行以下命令，移除隔离标记。\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```"
+  "notes": "# Metra v0.6.13\n\n## English\n\n- With **Auto-dock** enabled, the floating bubble now glides to the nearest side of the current display and shrinks when you release it. Move the pointer back over the bubble to keep it expanded.\n- The usage panel and **Settings** now share the same window size and position. The title, navigation and close buttons stay aligned as you switch between them.\n\nOn macOS, move Metra to Applications. Before the first launch, run this command to remove the quarantine attribute.\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```\n\n## 中文\n\n- 开启**自动吸边**后，拖动悬浮球并松手，它会滑向当前屏幕较近的一侧并逐渐收起。收起过程中移回鼠标，悬浮球会重新展开。\n- 用量面板与**设置**页现在共用相同的窗口尺寸和位置。切换时标题栏、导航按钮和关闭按钮保持对齐，窗口不再跳动。\n\n在 macOS 上，将 Metra 移入“应用程序”后、首次启动前执行以下命令，移除隔离标记。\n\n```sh\nsudo xattr -dr com.apple.quarantine /Applications/Metra.app\n```"
 }
